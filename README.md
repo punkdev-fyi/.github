@@ -7,10 +7,15 @@ The front page and shared defaults for [punkdev-fyi](https://github.com/punkdev-
 | `profile/README.md` | The organisation's front page |
 | `profile/banner.svg` | The banner on it |
 | `profile/avatar.svg`, `profile/avatar.png` | The organisation's picture. GitHub needs the PNG uploaded by hand, in the organisation's settings |
+| `previews/` | Link previews, one per repository. Upload each by hand, under Social preview in that repository's settings |
+| `tools/draw-banners.py` | Draws the banners and link previews |
+| `tools/update-versions.py` | Updates the version numbers on the front page |
 | `SECURITY.md` | The security policy for any repository here without its own |
 | `.github/ISSUE_TEMPLATE/` | The issue forms for any repository here without its own |
 
-When a tool is added, released or moved, update the table in `profile/README.md`.
+When a tool is added or moved, update the table in `profile/README.md`.
+Version numbers update themselves: `.github/workflows/versions.yml` checks each
+tool's latest release once a day. Run it from the Actions tab to update sooner.
 
 ## Colours
 
@@ -23,3 +28,12 @@ When a tool is added, released or moved, update the table in `profile/README.md`
 
 The lettering is [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono),
 drawn as shapes.
+
+## Drawing the banners
+
+The icons and taglines are at the top of `tools/draw-banners.py`. It needs
+fonttools, and JetBrains Mono as a `.ttf` file:
+
+```bash
+python tools/draw-banners.py JetBrainsMono-Regular.ttf banners
+```
