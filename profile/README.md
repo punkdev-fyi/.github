@@ -15,7 +15,7 @@ you too, help yourself.
 
 ## What's expected, and what's a bug
 
-In a distributed world it's hard to see what's expected and what is a bug. I
+In a distributed world it's hard to know what's expected and what is a bug. I
 practise spec driven development, but that doesn't mean I always use or don't use
 AI to code. It just means a spec, to me, is a contract of what the product
 _should_ do. If the code does something different, it is a bug and needs fixing. I
