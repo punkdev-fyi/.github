@@ -7,6 +7,8 @@ Draws every tool, or only the ones named.
 Needs fonttools. Writes NAME-banner.svg (1200 x 360, for a README) and
 NAME-preview.svg (1280 x 640, for a repository's social preview).
 """
+import hashlib
+import json
 import sys
 from pathlib import Path
 
@@ -14,7 +16,15 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
 
-PANEL, TEXT, OUTLINE, DIMMER = "#12131c", "#f894f8", "#f59ef3", "#e48be6"
+# thyme.json is an exact copy from release v1.1.0 of punkdev-fyi/thyme-theme. To move to
+# a newer release, replace the file and this digest, which is in its SHA256SUMS.
+THEME = Path(__file__).resolve().parent / "thyme.json"
+THEME_DIGEST = "b4044e0fa40fe2f25b95ebe333184c0ca1eed330245d2274e7a6b066668918ad"
+if hashlib.sha256(THEME.read_bytes()).hexdigest() != THEME_DIGEST:
+    sys.exit(f"{THEME} is not the release's copy")
+TOKENS = json.loads(THEME.read_text())["tokens"]
+PANEL, TEXT, OUTLINE, DIMMER = (
+    TOKENS[name] for name in ("panel_fill", "primary_text", "outline_colour", "secondary_text"))
 
 # Each icon is drawn in a 100 x 100 box, from the tool's own icon where it has one.
 LINE = f'fill="none" stroke="{TEXT}" stroke-linecap="round" stroke-linejoin="round"'
