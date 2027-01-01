@@ -22,6 +22,7 @@ Version numbers update themselves: `.github/workflows/versions.yml` checks each
 tool's latest release once a day. Run it from the Actions tab to update sooner.
 It writes the last column, so a new column goes before that one. The CI badges come
 from GitHub and show how each tool's checks went on `main`.
+Their heading has spaces that can't wrap, or GitHub shrinks them too small to read.
 
 ## Colours
 

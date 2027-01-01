@@ -3,7 +3,7 @@
 Small tools, each for one thing that annoyed me enough to fix it. If it annoys
 you too, help yourself.
 
-| | The very specific issue | Runs on | CI | Status |
+| | The very specific issue | Runs on | CI&nbsp;on&nbsp;main | Status |
 |---|---|---|---|---|
 | [**tfii**](https://github.com/punkdev-fyi/tfii) | The fuck is it? I know it's open, I just can't find it | macOS, Windows to follow | [![CI](https://github.com/punkdev-fyi/tfii/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/punkdev-fyi/tfii/actions/workflows/ci.yml?query=branch%3Amain) | [v0.3.2](https://github.com/punkdev-fyi/tfii/releases/latest) |
 | [**JFN**](https://github.com/punkdev-fyi/JFN) | Just Fucking Navigate. Google Maps to a Wahoo ELEMNT, without making a route first | Android | [![CI](https://github.com/punkdev-fyi/JFN/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/punkdev-fyi/JFN/actions/workflows/ci.yml?query=branch%3Amain) | [v1.0.2](https://github.com/punkdev-fyi/JFN/releases/latest) |
