@@ -28,6 +28,20 @@ least an ADR.\*
 \*I do however really fucking suck at writing ADRs and haven't done them yet in
 these repos. I will get better at this.
 
+## Getting up and running
+
+I use [mise](https://mise.jdx.dev) to make getting up and running easy, and the same
+every time. Once you've installed it, run this in any repo with a `mise.toml`:
+
+```bash
+mise trust
+mise install
+mise tasks
+```
+
+That fetches the right tools and lists everything you can run. It's optional. Each
+task only calls a script, and you can run those yourself.
+
 All MIT licensed.
 
 With love,
