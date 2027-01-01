@@ -59,6 +59,18 @@ def is_on(name, switch):
     return json.loads(result.stdout).get("enabled", True) if result.stdout.strip() else True
 
 
+def sponsor_button(name, turn_on=False):
+    """Whether the Sponsor button shows. Only the GraphQL API has this setting."""
+    query = "query($o:String!,$n:String!){repository(owner:$o,name:$n){id hasSponsorshipsEnabled}}"
+    found = json.loads(run("gh", "api", "graphql", "-f", f"query={query}", "-f", f"o={OWNER}", "-f", f"n={name}"))
+    repository = found["data"]["repository"]
+    if turn_on:
+        change = ("mutation($id:ID!){updateRepository(input:{repositoryId:$id,hasSponsorshipsEnabled:true})"
+                  "{repository{hasSponsorshipsEnabled}}}")
+        run("gh", "api", "graphql", "-f", f"query={change}", "-f", f"id={repository['id']}")
+    return repository["hasSponsorshipsEnabled"]
+
+
 def settings(name, check):
     repository = f"repos/{OWNER}/{name}"
     differences = []
@@ -78,6 +90,10 @@ def settings(name, check):
             differences.append(label)
             if not check:
                 api(f"{repository}/{switch}", "PUT")
+    if not sponsor_button(name):
+        differences.append("sponsor button")
+        if not check:
+            sponsor_button(name, turn_on=True)
     # Rules are matched by what they protect, so a rule under another name is replaced, not doubled.
     existing = {}
     for entry in api(f"{repository}/rulesets"):
