@@ -12,6 +12,7 @@ you too, help yourself.
 | [**the-front-buttons**](https://github.com/punkdev-fyi/the-front-buttons) | A Stream Deck XL that does what I want, without Elgato's software | macOS, Windows | [v0.1.0](https://github.com/punkdev-fyi/the-front-buttons/releases/latest) |
 | [**Punchline**](https://github.com/punkdev-fyi/Punchline) | One key for an unannounced webcam close-up, mid-call | Windows, macOS | Build from source |
 | [**Thymian**](https://github.com/punkdev-fyi/Thymian) | The see-through clock and weather widget a HyperOS update took away | Android | [v1.0.4](https://github.com/punkdev-fyi/Thymian/releases/latest) |
+| [**thyme-theme**](https://github.com/punkdev-fyi/thyme-theme) | The same pink, typed out by hand in every one of these | Anything that can show pink | [v1.0.0](https://github.com/punkdev-fyi/thyme-theme/releases/latest) |
 
 ## What's expected, and what's a bug
 

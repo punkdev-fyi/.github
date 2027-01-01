@@ -47,6 +47,12 @@ ICONS = {
     "Thymian": (f'<g transform="translate(-6 -6)">{CLOCK}</g>'
                 f'<path d="{CLOUD}" fill="{PANEL}" stroke="{PANEL}" stroke-width="12" stroke-linejoin="round"/>'
                 f'<path d="{CLOUD}" {SOLID} stroke-width="2"/>'),
+    # A sprig of thyme: a stem, three pairs of leaves and one at the tip.
+    "thyme-theme": (f'<path d="M50 86V30" {LINE} stroke-width="5"/>'
+                    f'<ellipse cx="50" cy="20" rx="6.5" ry="10" fill="{TEXT}"/>'
+                    + "".join(f'<ellipse cx="{50 + side * 15}" cy="{y}" rx="12" ry="6.5" '
+                              f'transform="rotate({-32 * side} {50 + side * 15} {y})" fill="{TEXT}"/>'
+                              for y in (34, 50, 66) for side in (-1, 1))),
 }
 TAGLINES = {
     "punkdev-fyi": ("I am possibly the only one bothered", "by these very specific issues"),
@@ -57,6 +63,7 @@ TAGLINES = {
     "the-front-buttons": ("A Stream Deck XL,", "without Elgato's software"),
     "Punchline": ("An unannounced webcam close-up,", "one key, mid-call"),
     "Thymian": ("The see-through clock and weather", "widget an update took away"),
+    "thyme-theme": ("The neon pink look these tools", "share, kept in one place"),
 }
 
 
