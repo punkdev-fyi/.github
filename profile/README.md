@@ -29,4 +29,8 @@ these repos. I will get better at this.
 
 All MIT licensed.
 
-[punkdev.fyi](https://punkdev.fyi) 🩷 [Ko-fi](https://ko-fi.com/punkdev)
+With love,
+
+[punkdev.fyi](https://punkdev.fyi) 🩷 
+
+[Ko-fi](https://ko-fi.com/punkdev) - for if you really just fancy saying "thanks" in the currency of caffeine 
