@@ -16,15 +16,13 @@ you too, help yourself.
 ## What's expected, and what's a bug
 
 In a distributed world it's hard to see what's expected and what is a bug. I
-practise spec driven development. That doesn't mean I always use AI to code, or
-that I never do. It just means that a spec, to me, is a contract of what the
-product _should_ do. If the code does something different, it is a bug and needs
-fixing.
-
-I also think that any open source code that doesn't make its decisions clear
-doesn't respect its contributors' time. So I endeavour to make my reasoning clear
-in my projects, and _big_ changes will (read: should) be documented with, at the
-very least, an ADR (architecture decision record).
+practise spec driven development, but that doesn't mean I always use or don't use
+AI to code. It just means a spec, to me, is a contract of what the product
+_should_ do. If the code does something different, it is a bug and needs fixing. I
+also think that any open source code that doesn't make decisions clear doesn't
+respect its contributors' time. So I endeavour to make my reasoning clear in my
+projects and _big_ changes will (read: should) be documented with at the very
+least an ADR.
 
 All MIT licensed.
 
