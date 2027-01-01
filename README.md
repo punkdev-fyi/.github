@@ -12,6 +12,7 @@ The front page and shared defaults for [punkdev-fyi](https://github.com/punkdev-
 | `tools/update-versions.py` | Updates the version numbers on the front page |
 | `tools/repository.py` | Creates a repository from the [template](https://github.com/punkdev-fyi/template), or brings one into line |
 | `rules/` | The branch and tag rules every repository gets |
+| `.github/FUNDING.yml` | The Sponsor button for any repository here without its own |
 | `SECURITY.md` | The security policy for any repository here without its own |
 | `.github/ISSUE_TEMPLATE/` | The issue forms for any repository here without its own |
 

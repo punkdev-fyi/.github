@@ -15,4 +15,4 @@ you too, help yourself.
 
 All MIT licensed.
 
-[punkdev.fyi](https://punkdev.fyi) 🩷
+[punkdev.fyi](https://punkdev.fyi) 🩷 [Ko-fi](https://ko-fi.com/punkdev)
