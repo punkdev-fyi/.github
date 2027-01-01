@@ -14,4 +14,5 @@ you too, help yourself.
 | [**Thymian**](https://github.com/punkdev-fyi/Thymian) | The see-through clock and weather widget a HyperOS update took away | Android | [v1.0.4](https://github.com/punkdev-fyi/Thymian/releases/latest) |
 
 All MIT licensed.
+
 [punkdev.fyi](https://punkdev.fyi) 🩷
