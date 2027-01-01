@@ -1,0 +1,17 @@
+name: I have a very specific issue too
+description: Something this tool could fix, but doesn't yet
+labels: [enhancement]
+body:
+  - type: textarea
+    id: issue
+    attributes:
+      label: What's the very specific issue?
+      description: The annoying thing itself, rather than the feature.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: What do you do about it now?
+    validations:
+      required: false

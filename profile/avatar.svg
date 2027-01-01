@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>An open neon safety pin on a dark tile</title>
+  <rect x="16" y="16" width="480" height="480" rx="97" fill="#12131c" stroke="#f59ef3" stroke-width="32"/>
+  <g transform="translate(219 268) rotate(-58) scale(1.06)" stroke="#f894f8" stroke-linejoin="round">
+    <path d="M110-36H-120" fill="none" stroke-width="24"/>
+    <circle cx="-120" cy="0" r="36" fill="none" stroke-width="24"/>
+    <path d="M84-36H116A37 37 0 0 1 116 38H84" fill="none" stroke-width="34" stroke-linecap="round"/>
+    <path d="M-140.4 43.5L-130.2 21.7L41.9 102.3L102.1 143.7L31.7 124.1Z" fill="#f894f8" stroke="none"/>
+  </g>
+</svg>

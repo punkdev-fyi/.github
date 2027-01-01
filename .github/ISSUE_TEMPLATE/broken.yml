@@ -1,0 +1,28 @@
+name: It's broken
+description: Something doesn't work the way it says it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: If it's a security problem, please report it from the Security tab instead.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Include what you did, what you expected, and any error. Leave out anything private.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Which version?
+      placeholder: v1.0.1, or the commit you built
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: What are you running it on?
+      placeholder: Pixel 10 Pro, Android 17
+    validations:
+      required: true
