@@ -22,7 +22,10 @@ _should_ do. If the code does something different, it is a bug and needs fixing.
 also think that any open source code that doesn't make decisions clear doesn't
 respect its contributors' time. So I endeavour to make my reasoning clear in my
 projects and _big_ changes will (read: should) be documented with at the very
-least an ADR.
+least an ADR.\*
+
+\*I do however really fucking suck at writing ADRs and haven't done them yet in
+these repos. I will get better at this.
 
 All MIT licensed.
 
