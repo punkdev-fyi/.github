@@ -143,7 +143,11 @@ def add_to_front_page(text, options):
     rows = [line for line in text.split("\n") if line.startswith("| [**")]
     if not rows:
         sys.exit("the front page has no table to add to")
-    row = f"| [**{options.name}**](https://github.com/{OWNER}/{options.name}) | {options.issue} | {options.runs_on} | No release yet |"
+    page = f"https://github.com/{OWNER}/{options.name}"
+    checks = f"{page}/actions/workflows/ci.yml"
+    badge = f"[![CI]({checks}/badge.svg?branch=main)]({checks}?query=branch%3Amain)"
+    # update-versions.py writes the last cell, so the badge goes before it.
+    row = f"| [**{options.name}**]({page}) | {options.issue} | {options.runs_on} | {badge} | No release yet |"
     return text.replace(rows[-1], f"{rows[-1]}\n{row}")
 
 
