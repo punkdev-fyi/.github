@@ -13,4 +13,5 @@ you too, help yourself.
 | [**Punchline**](https://github.com/punkdev-fyi/Punchline) | One key for an unannounced webcam close-up, mid-call | Windows, macOS | Build from source |
 | [**Thymian**](https://github.com/punkdev-fyi/Thymian) | The see-through clock and weather widget a HyperOS update took away | Android | [v1.0.4](https://github.com/punkdev-fyi/Thymian/releases/latest) |
 
-All MIT licensed. More at [punkdev.fyi](https://punkdev.fyi).
+All MIT licensed.
+[punkdev.fyi](https://punkdev.fyi) 🩷
