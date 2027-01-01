@@ -10,6 +10,8 @@ The front page and shared defaults for [punkdev-fyi](https://github.com/punkdev-
 | `previews/` | Link previews, one per repository. Upload each by hand, under Social preview in that repository's settings |
 | `tools/draw-banners.py` | Draws the banners and link previews |
 | `tools/update-versions.py` | Updates the version numbers on the front page |
+| `tools/repository.py` | Creates a repository from the [template](https://github.com/punkdev-fyi/template), or brings one into line |
+| `rules/` | The branch and tag rules every repository gets |
 | `SECURITY.md` | The security policy for any repository here without its own |
 | `.github/ISSUE_TEMPLATE/` | The issue forms for any repository here without its own |
 
@@ -28,6 +30,16 @@ tool's latest release once a day. Run it from the Actions tab to update sooner.
 
 The lettering is [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono),
 drawn as shapes.
+
+## Making a repository
+
+`tools/repository.py new` creates one from the template, fills it in and applies
+the shared settings. `--help` lists what it needs. To see how an existing one
+differs, without changing it:
+
+```bash
+python3 tools/repository.py settings NAME --check
+```
 
 ## Drawing the banners
 

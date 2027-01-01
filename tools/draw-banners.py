@@ -1,6 +1,8 @@
 """Draws a neon banner and a link preview for each tool, as SVG.
 
-Usage: python tools/draw-banners.py JetBrainsMono-Regular.ttf OUTPUT_FOLDER
+Usage: python tools/draw-banners.py JetBrainsMono-Regular.ttf OUTPUT_FOLDER [NAME ...]
+
+Draws every tool, or only the ones named.
 
 Needs fonttools. Writes NAME-banner.svg (1200 x 360, for a README) and
 NAME-preview.svg (1280 x 640, for a repository's social preview).
@@ -122,7 +124,7 @@ def main():
     font_path, folder = sys.argv[1], Path(sys.argv[2])
     lettering = Lettering(font_path)
     folder.mkdir(parents=True, exist_ok=True)
-    for name in ICONS:
+    for name in sys.argv[3:] or ICONS:
         (folder / f"{name}-banner.svg").write_text(draw(lettering, name, 1200, 360, 32, False, BANNER))
         (folder / f"{name}-preview.svg").write_text(draw(lettering, name, 1280, 640, 40, True, PREVIEW))
 
